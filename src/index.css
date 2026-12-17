@@ -1,0 +1,182 @@
+@import "tailwindcss";
+@import "@xyflow/react/dist/style.css";
+
+@layer base {
+  body {
+    font-family: 'Inter', 'PingFang HK', 'Microsoft JhengHei', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #020617;
+    color: #f1f5f9;
+    overflow: hidden;
+  }
+
+  code, pre, .font-mono {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0f172a;
+}
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}
+
+/* React Flow dark theme defaults */
+.react-flow__background {
+  background-color: #020617;
+}
+.react-flow__controls {
+  background: #0f172a !important;
+  border: 1px solid #1e293b !important;
+  border-radius: 0.75rem !important;
+  overflow: hidden;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.5) !important;
+}
+.react-flow__controls-button {
+  background: #0f172a !important;
+  border-bottom: 1px solid #1e293b !important;
+  fill: #94a3b8 !important;
+  color: #94a3b8 !important;
+}
+.react-flow__controls-button:hover {
+  background: #1e293b !important;
+  fill: #f8fafc !important;
+}
+.react-flow__minimap {
+  background: #0f172a !important;
+  border: 1px solid #334155 !important;
+  border-radius: 0.75rem !important;
+}
+.react-flow__handle {
+  width: 11px !important;
+  height: 11px !important;
+  border: 2px solid #020617 !important;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, opacity 0.15s ease;
+}
+.react-flow__handle:hover {
+  transform: scale(1.4);
+}
+.react-flow__node-avZone {
+  z-index: -1 !important;
+}
+.react-flow__node-avZone.selected {
+  z-index: 2 !important;
+}
+.react-flow__resize-control {
+  z-index: 50 !important;
+}
+
+/* Compatible Port Pulse Glow while wiring */
+@keyframes portPulse {
+  0%, 100% {
+    box-shadow: 0 0 0 3px rgba(34, 211, 238, 0.55), 0 0 12px rgba(34, 211, 238, 0.9);
+  }
+  50% {
+    box-shadow: 0 0 0 6px rgba(16, 185, 129, 0.45), 0 0 16px rgba(16, 185, 129, 1);
+  }
+}
+.port-compatible-glow {
+  animation: portPulse 1s ease-in-out infinite !important;
+  transform: scale(1.38) !important;
+  z-index: 40 !important;
+}
+.port-incompatible-dim {
+  opacity: 0.22 !important;
+}
+
+/* ========================================================================= */
+/* LIGHT BLUEPRINT PAPER MODE (Presentation / Estates Review Mode)           */
+/* ========================================================================= */
+html.light-theme body {
+  background-color: #f1f5f9;
+  color: #0f172a;
+}
+html.light-theme .bg-slate-950,
+html.light-theme .bg-slate-950\/95,
+html.light-theme .bg-slate-950\/90,
+html.light-theme .bg-slate-950\/80,
+html.light-theme .bg-slate-950\/70,
+html.light-theme .bg-slate-950\/60 {
+  background-color: #f8fafc !important;
+}
+html.light-theme .bg-slate-900,
+html.light-theme .bg-slate-900\/95,
+html.light-theme .bg-slate-900\/90,
+html.light-theme .bg-slate-900\/70 {
+  background-color: #ffffff !important;
+}
+html.light-theme .bg-slate-800,
+html.light-theme .bg-slate-800\/90,
+html.light-theme .bg-slate-800\/70,
+html.light-theme .hover\:bg-slate-800:hover,
+html.light-theme .hover\:bg-slate-800\/80:hover,
+html.light-theme .hover\:bg-slate-800\/40:hover {
+  background-color: #e2e8f0 !important;
+}
+html.light-theme .border-slate-800,
+html.light-theme .border-slate-800\/90,
+html.light-theme .border-slate-800\/80,
+html.light-theme .border-slate-800\/70,
+html.light-theme .border-slate-700 {
+  border-color: #cbd5e1 !important;
+}
+html.light-theme .text-white,
+html.light-theme .text-slate-100 {
+  color: #0f172a !important;
+}
+html.light-theme .text-slate-200,
+html.light-theme .text-slate-300 {
+  color: #1e293b !important;
+}
+html.light-theme .text-slate-400 {
+  color: #475569 !important;
+}
+html.light-theme .text-cyan-300,
+html.light-theme .text-cyan-400 {
+  color: #0284c7 !important;
+}
+html.light-theme .text-emerald-400,
+html.light-theme .text-emerald-300 {
+  color: #059669 !important;
+}
+html.light-theme .text-amber-300 {
+  color: #b45309 !important;
+}
+html.light-theme .bg-blue-600 .text-white,
+html.light-theme .bg-blue-600,
+html.light-theme .bg-cyan-600,
+html.light-theme .bg-emerald-600 {
+  color: #ffffff !important;
+}
+html.light-theme .bg-amber-500 {
+  color: #0f172a !important;
+}
+html.light-theme .react-flow__background {
+  background-color: #f1f5f9 !important;
+}
+html.light-theme .react-flow__controls,
+html.light-theme .react-flow__controls-button,
+html.light-theme .react-flow__minimap {
+  background: #ffffff !important;
+  border-color: #cbd5e1 !important;
+  fill: #334155 !important;
+  color: #334155 !important;
+}
+html.light-theme .react-flow__handle {
+  border-color: #ffffff !important;
+}
+html.light-theme ::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+html.light-theme ::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+}

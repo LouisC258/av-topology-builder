@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+*.tsbuildinfo
+
+# Local env & Vercel
+.env
+.env.local
+.env.*.local
+.vercel
+
+# Local legacy backup (keep local only, do not push)
+av_topology_builder.html
+
+# Editor & OS
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+*.log
+
+.vercel

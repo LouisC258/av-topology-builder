@@ -1,0 +1,3466 @@
+[
+  {
+    "typeId": "room_pc",
+    "category": "video",
+    "name": "駐場電腦 (Room PC - 待填規格)",
+    "icon": "fa-desktop",
+    "ru": 0,
+    "poeWatts": 0,
+    "powerWatts": 150,
+    "price": 7800,
+    "resCap": "4K60",
+    "bwGbps": 0,
+    "inputs": [
+      {
+        "name": "LAN In",
+        "type": "LAN"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "HDMI Out 1",
+        "type": "HDMI"
+      },
+      {
+        "name": "HDMI Out 2",
+        "type": "HDMI"
+      },
+      {
+        "name": "3.5mm Audio Out",
+        "type": "AUDIO",
+        "unbalanced": true
+      }
+    ]
+  },
+  {
+    "typeId": "laptop",
+    "category": "video",
+    "name": "演講台/會議枱手提電腦 (BYOD Laptop)",
+    "icon": "fa-laptop",
+    "ru": 0,
+    "poeWatts": 0,
+    "powerWatts": 65,
+    "price": 0,
+    "resCap": "4K60",
+    "bwGbps": 0,
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "HDMI Out",
+        "type": "HDMI"
+      },
+      {
+        "name": "3.5mm Audio Out",
+        "type": "AUDIO",
+        "unbalanced": true
+      }
+    ]
+  },
+  {
+    "typeId": "ptz_cam",
+    "category": "video",
+    "name": "4K PoE+ PTZ Camera (待填牌子及型號)",
+    "icon": "fa-video",
+    "ru": 0,
+    "poeWatts": 25,
+    "powerWatts": 25,
+    "price": 14500,
+    "resCap": "4K60",
+    "bwGbps": 0.25,
+    "inputs": [
+      {
+        "name": "PoE+ LAN",
+        "type": "LAN"
+      },
+      {
+        "name": "RS-232 In",
+        "type": "RS232"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "HDMI Out",
+        "type": "HDMI"
+      },
+      {
+        "name": "3G-SDI Out",
+        "type": "SDI"
+      }
+    ]
+  },
+  {
+    "typeId": "display_tv",
+    "category": "video",
+    "name": "Commercial Display / TV [待填牌子及尺寸，如 65\" / 75\" / 85\"]",
+    "icon": "fa-tv",
+    "ru": 0,
+    "poeWatts": 0,
+    "powerWatts": 220,
+    "price": 16800,
+    "resCap": "4K60",
+    "bwGbps": 0,
+    "inputs": [
+      {
+        "name": "HDMI In 1",
+        "type": "HDMI"
+      },
+      {
+        "name": "HDMI In 2",
+        "type": "HDMI"
+      },
+      {
+        "name": "RS-232 In",
+        "type": "RS232"
+      },
+      {
+        "name": "LAN Control",
+        "type": "LAN"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "Audio Out",
+        "type": "AUDIO"
+      }
+    ]
+  },
+  {
+    "typeId": "touch_tv_65",
+    "category": "video",
+    "name": "Interactive Touch Display [待填牌子及尺寸，如 65\" / 75\" / 86\"]",
+    "icon": "fa-chalkboard",
+    "ru": 0,
+    "poeWatts": 0,
+    "powerWatts": 250,
+    "price": 22000,
+    "resCap": "4K60",
+    "bwGbps": 0,
+    "inputs": [
+      {
+        "name": "HDMI In 1",
+        "type": "HDMI"
+      },
+      {
+        "name": "HDMI In 2",
+        "type": "HDMI"
+      },
+      {
+        "name": "LAN In",
+        "type": "LAN"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "HDMI Out",
+        "type": "HDMI"
+      },
+      {
+        "name": "Audio Out",
+        "type": "AUDIO"
+      }
+    ]
+  },
+  {
+    "typeId": "tv_75",
+    "category": "video",
+    "name": "Commercial Display / TV [待填牌子及尺寸]",
+    "icon": "fa-tv",
+    "ru": 0,
+    "poeWatts": 0,
+    "powerWatts": 220,
+    "price": 16800,
+    "resCap": "4K60",
+    "bwGbps": 0,
+    "inputs": [
+      {
+        "name": "HDMI In 1",
+        "type": "HDMI"
+      },
+      {
+        "name": "HDMI In 2",
+        "type": "HDMI"
+      },
+      {
+        "name": "RS-232 In",
+        "type": "RS232"
+      }
+    ],
+    "outputs": []
+  },
+  {
+    "typeId": "laser_proj",
+    "category": "video",
+    "name": "4K 雷射投影機 (Laser Projector - 待填流明及型號)",
+    "icon": "fa-film",
+    "ru": 0,
+    "poeWatts": 0,
+    "powerWatts": 550,
+    "price": 48000,
+    "resCap": "4K60",
+    "bwGbps": 0,
+    "inputs": [
+      {
+        "name": "HDMI In 1",
+        "type": "HDMI"
+      },
+      {
+        "name": "HDMI In 2",
+        "type": "HDMI"
+      },
+      {
+        "name": "HDBaseT / LAN In",
+        "type": "LAN"
+      },
+      {
+        "name": "RS-232 In",
+        "type": "RS232"
+      }
+    ],
+    "outputs": []
+  },
+  {
+    "typeId": "novastar_vx1000",
+    "category": "video",
+    "name": "LED Wall 視訊處理器 / Sending Box (待填型號)",
+    "icon": "fa-chess-board",
+    "ru": 1,
+    "poeWatts": 0,
+    "powerWatts": 65,
+    "price": 19800,
+    "resCap": "4K60",
+    "bwGbps": 0,
+    "inputs": [
+      {
+        "name": "HDMI In 1",
+        "type": "HDMI"
+      },
+      {
+        "name": "HDMI In 2",
+        "type": "HDMI"
+      },
+      {
+        "name": "Control LAN",
+        "type": "LAN"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "LED Port Out 1",
+        "type": "LAN"
+      },
+      {
+        "name": "LED Port Out 2",
+        "type": "LAN"
+      }
+    ]
+  },
+  {
+    "typeId": "led_wall_165",
+    "category": "video",
+    "name": "室內微間距 LED Wall 顯示屏 (待填尺寸及 Pitch)",
+    "icon": "fa-tv",
+    "ru": 0,
+    "poeWatts": 0,
+    "powerWatts": 1200,
+    "price": 198000,
+    "resCap": "4K60",
+    "bwGbps": 0,
+    "inputs": [
+      {
+        "name": "Cabinet Data In 1",
+        "type": "LAN"
+      },
+      {
+        "name": "Cabinet Data In 2",
+        "type": "LAN"
+      }
+    ],
+    "outputs": []
+  },
+  {
+    "typeId": "nvx_e30",
+    "category": "video",
+    "name": "Crestron DM-NVX-E30 (4K60 4:4:4 AVoIP Encoder)",
+    "icon": "fa-microchip",
+    "ru": 0,
+    "poeWatts": 30,
+    "powerWatts": 30,
+    "price": 9200,
+    "resCap": "4K60",
+    "bwGbps": 0.85,
+    "inputs": [
+      {
+        "name": "HDMI In",
+        "type": "HDMI"
+      },
+      {
+        "name": "Audio In",
+        "type": "AUDIO"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "LAN PoE+",
+        "type": "LAN"
+      },
+      {
+        "name": "Audio Out",
+        "type": "AUDIO"
+      },
+      {
+        "name": "RS-232",
+        "type": "RS232"
+      }
+    ]
+  },
+  {
+    "typeId": "nvx_d30",
+    "category": "video",
+    "name": "Crestron DM-NVX-D30 (4K60 4:4:4 AVoIP Decoder)",
+    "icon": "fa-microchip",
+    "ru": 0,
+    "poeWatts": 30,
+    "powerWatts": 30,
+    "price": 9200,
+    "resCap": "4K60",
+    "bwGbps": 0,
+    "inputs": [
+      {
+        "name": "LAN PoE+",
+        "type": "LAN"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "HDMI Out",
+        "type": "HDMI"
+      },
+      {
+        "name": "Audio Out",
+        "type": "AUDIO"
+      },
+      {
+        "name": "RS-232",
+        "type": "RS232"
+      }
+    ]
+  },
+  {
+    "typeId": "nvx_350",
+    "category": "video",
+    "name": "Crestron DM-NVX-350 (4K60 Transceiver 雙向編解碼 + USB/KVM)",
+    "icon": "fa-arrows-left-right",
+    "ru": 0,
+    "poeWatts": 30,
+    "powerWatts": 30,
+    "price": 11800,
+    "resCap": "4K60",
+    "bwGbps": 0.85,
+    "inputs": [
+      {
+        "name": "HDMI In 1",
+        "type": "HDMI"
+      },
+      {
+        "name": "HDMI In 2",
+        "type": "HDMI"
+      },
+      {
+        "name": "Audio In",
+        "type": "AUDIO"
+      },
+      {
+        "name": "LAN In",
+        "type": "LAN"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "LAN Out",
+        "type": "LAN"
+      },
+      {
+        "name": "SFP Out",
+        "type": "FIBER"
+      },
+      {
+        "name": "HDMI Out",
+        "type": "HDMI"
+      },
+      {
+        "name": "Audio Out",
+        "type": "AUDIO"
+      },
+      {
+        "name": "RS-232",
+        "type": "RS232"
+      }
+    ]
+  },
+  {
+    "typeId": "nvx_351",
+    "category": "video",
+    "name": "Crestron DM-NVX-351 (4K60 Transceiver + Downmix)",
+    "icon": "fa-arrows-left-right",
+    "ru": 0,
+    "poeWatts": 30,
+    "powerWatts": 30,
+    "price": 12400,
+    "resCap": "4K60",
+    "bwGbps": 0.85,
+    "inputs": [
+      {
+        "name": "HDMI In 1",
+        "type": "HDMI"
+      },
+      {
+        "name": "HDMI In 2",
+        "type": "HDMI"
+      },
+      {
+        "name": "Audio In",
+        "type": "AUDIO"
+      },
+      {
+        "name": "LAN In",
+        "type": "LAN"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "LAN Out",
+        "type": "LAN"
+      },
+      {
+        "name": "SFP Out",
+        "type": "FIBER"
+      },
+      {
+        "name": "HDMI Out",
+        "type": "HDMI"
+      },
+      {
+        "name": "Audio Out",
+        "type": "AUDIO"
+      },
+      {
+        "name": "RS-232",
+        "type": "RS232"
+      }
+    ]
+  },
+  {
+    "typeId": "nvx_360",
+    "category": "video",
+    "name": "Crestron DM-NVX-360 (4K60 Transceiver + AES67 + USB-C)",
+    "icon": "fa-arrows-left-right",
+    "ru": 0,
+    "poeWatts": 30,
+    "powerWatts": 30,
+    "price": 12500,
+    "resCap": "4K60",
+    "bwGbps": 0.85,
+    "inputs": [
+      {
+        "name": "HDMI In",
+        "type": "HDMI"
+      },
+      {
+        "name": "Audio In",
+        "type": "AUDIO"
+      },
+      {
+        "name": "LAN In",
+        "type": "LAN"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "LAN Out",
+        "type": "LAN"
+      },
+      {
+        "name": "SFP Out",
+        "type": "FIBER"
+      },
+      {
+        "name": "HDMI Out",
+        "type": "HDMI"
+      },
+      {
+        "name": "Dante/AES67 Out",
+        "type": "DANTE"
+      },
+      {
+        "name": "RS-232",
+        "type": "RS232"
+      }
+    ]
+  },
+  {
+    "typeId": "nvx_363",
+    "category": "video",
+    "name": "Crestron DM-NVX-363 (4K60 Transceiver + Dante + Downmix)",
+    "icon": "fa-arrows-left-right",
+    "ru": 0,
+    "poeWatts": 30,
+    "powerWatts": 30,
+    "price": 13200,
+    "resCap": "4K60",
+    "bwGbps": 0.85,
+    "inputs": [
+      {
+        "name": "HDMI In",
+        "type": "HDMI"
+      },
+      {
+        "name": "Audio In",
+        "type": "AUDIO"
+      },
+      {
+        "name": "Dante In",
+        "type": "DANTE"
+      },
+      {
+        "name": "LAN In",
+        "type": "LAN"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "LAN Out",
+        "type": "LAN"
+      },
+      {
+        "name": "SFP Out",
+        "type": "FIBER"
+      },
+      {
+        "name": "HDMI Out",
+        "type": "HDMI"
+      },
+      {
+        "name": "Dante Out",
+        "type": "DANTE"
+      },
+      {
+        "name": "RS-232",
+        "type": "RS232"
+      }
+    ]
+  },
+  {
+    "typeId": "nvx_384",
+    "category": "video",
+    "name": "Crestron DM-NVX-384 (5K / USB-C Multi-Input Transceiver)",
+    "icon": "fa-arrows-left-right",
+    "ru": 0,
+    "poeWatts": 30,
+    "powerWatts": 30,
+    "price": 14500,
+    "resCap": "4K60",
+    "bwGbps": 0.85,
+    "inputs": [
+      {
+        "name": "USB-C In 1",
+        "type": "HDMI"
+      },
+      {
+        "name": "USB-C In 2",
+        "type": "HDMI"
+      },
+      {
+        "name": "HDMI In 1",
+        "type": "HDMI"
+      },
+      {
+        "name": "HDMI In 2",
+        "type": "HDMI"
+      },
+      {
+        "name": "LAN In",
+        "type": "LAN"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "LAN Out",
+        "type": "LAN"
+      },
+      {
+        "name": "SFP Out",
+        "type": "FIBER"
+      },
+      {
+        "name": "HDMI Out",
+        "type": "HDMI"
+      },
+      {
+        "name": "Audio Out",
+        "type": "AUDIO"
+      },
+      {
+        "name": "RS-232",
+        "type": "RS232"
+      }
+    ]
+  },
+  {
+    "typeId": "nvx_e760",
+    "category": "video",
+    "name": "Crestron DM-NVX-E760 (DM Lite / HDBT 轉 NVX 橋接 Encoder)",
+    "icon": "fa-microchip",
+    "ru": 0,
+    "poeWatts": 30,
+    "powerWatts": 30,
+    "price": 11200,
+    "resCap": "4K60",
+    "bwGbps": 0.85,
+    "inputs": [
+      {
+        "name": "DM Lite In",
+        "type": "LAN"
+      },
+      {
+        "name": "HDMI In",
+        "type": "HDMI"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "LAN PoE+",
+        "type": "LAN"
+      },
+      {
+        "name": "RS-232",
+        "type": "RS232"
+      }
+    ]
+  },
+  {
+    "typeId": "nvx_d80",
+    "category": "video",
+    "name": "Crestron DM-NVX-D80-IOAV (OPS 插卡式 NVX Decoder)",
+    "icon": "fa-Sim-card",
+    "ru": 0,
+    "poeWatts": 30,
+    "powerWatts": 30,
+    "price": 10500,
+    "resCap": "4K60",
+    "bwGbps": 0,
+    "inputs": [
+      {
+        "name": "LAN PoE+",
+        "type": "LAN"
+      },
+      {
+        "name": "SFP In",
+        "type": "FIBER"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "OPS Display Out",
+        "type": "HDMI"
+      },
+      {
+        "name": "Dante Out",
+        "type": "DANTE"
+      }
+    ]
+  },
+  {
+    "typeId": "nvx_enc",
+    "category": "video",
+    "name": "Crestron DM-NVX-E30 (4K60 Encoder)",
+    "icon": "fa-microchip",
+    "ru": 0,
+    "poeWatts": 30,
+    "powerWatts": 30,
+    "price": 9200,
+    "resCap": "4K60",
+    "bwGbps": 0.85,
+    "inputs": [
+      {
+        "name": "HDMI In",
+        "type": "HDMI"
+      },
+      {
+        "name": "Audio In",
+        "type": "AUDIO"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "LAN PoE+",
+        "type": "LAN"
+      },
+      {
+        "name": "Dante Out",
+        "type": "DANTE"
+      }
+    ]
+  },
+  {
+    "typeId": "nvx_dec",
+    "category": "video",
+    "name": "Crestron DM-NVX-D30 (4K60 Decoder)",
+    "icon": "fa-microchip",
+    "ru": 0,
+    "poeWatts": 30,
+    "powerWatts": 30,
+    "price": 9200,
+    "resCap": "4K60",
+    "bwGbps": 0,
+    "inputs": [
+      {
+        "name": "LAN PoE+",
+        "type": "LAN"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "HDMI Out",
+        "type": "HDMI"
+      },
+      {
+        "name": "RS-232",
+        "type": "RS232"
+      }
+    ]
+  },
+  {
+    "typeId": "crestron_dmf_ci8",
+    "category": "video",
+    "name": "Crestron DMF-CI-8 (2RU 8槽 NVX 機櫃刀片機箱)",
+    "icon": "fa-server",
+    "ru": 2,
+    "poeWatts": 0,
+    "powerWatts": 240,
+    "price": 14800,
+    "resCap": "4K60",
+    "bwGbps": 0,
+    "inputs": [
+      {
+        "name": "Slot 1 In",
+        "type": "HDMI"
+      },
+      {
+        "name": "Slot 2 In",
+        "type": "HDMI"
+      },
+      {
+        "name": "Slot 3 In",
+        "type": "HDMI"
+      },
+      {
+        "name": "Slot 4 In",
+        "type": "HDMI"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "Slot 1 LAN",
+        "type": "LAN"
+      },
+      {
+        "name": "Slot 2 LAN",
+        "type": "LAN"
+      },
+      {
+        "name": "Slot 3 LAN",
+        "type": "LAN"
+      },
+      {
+        "name": "Slot 4 LAN",
+        "type": "LAN"
+      }
+    ]
+  },
+  {
+    "typeId": "crestron_hd_md4x2",
+    "category": "video",
+    "name": "Crestron HD-MD4X2-4KZ-E (4x2 4K60 Matrix Switcher)",
+    "icon": "fa-shuffle",
+    "ru": 1,
+    "poeWatts": 0,
+    "powerWatts": 25,
+    "price": 8800,
+    "resCap": "4K60",
+    "bwGbps": 0,
+    "inputs": [
+      {
+        "name": "HDMI In 1",
+        "type": "HDMI"
+      },
+      {
+        "name": "HDMI In 2",
+        "type": "HDMI"
+      },
+      {
+        "name": "HDMI In 3",
+        "type": "HDMI"
+      },
+      {
+        "name": "HDMI In 4",
+        "type": "HDMI"
+      },
+      {
+        "name": "LAN Control",
+        "type": "LAN"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "HDMI Out 1",
+        "type": "HDMI"
+      },
+      {
+        "name": "HDMI Out 2",
+        "type": "HDMI"
+      },
+      {
+        "name": "Audio Out",
+        "type": "AUDIO"
+      }
+    ]
+  },
+  {
+    "typeId": "crestron_dm_md8x8",
+    "category": "video",
+    "name": "Crestron DM-MD8X8-CPU3 (8x8 DigitalMedia Matrix)",
+    "icon": "fa-border-all",
+    "ru": 4,
+    "poeWatts": 0,
+    "powerWatts": 180,
+    "price": 54000,
+    "resCap": "4K60",
+    "bwGbps": 0,
+    "inputs": [
+      {
+        "name": "HDMI In 1",
+        "type": "HDMI"
+      },
+      {
+        "name": "HDMI In 2",
+        "type": "HDMI"
+      },
+      {
+        "name": "HDMI In 3",
+        "type": "HDMI"
+      },
+      {
+        "name": "HDMI In 4",
+        "type": "HDMI"
+      },
+      {
+        "name": "LAN Control",
+        "type": "LAN"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "HDMI Out 1",
+        "type": "HDMI"
+      },
+      {
+        "name": "HDMI Out 2",
+        "type": "HDMI"
+      },
+      {
+        "name": "DM Out 3",
+        "type": "LAN"
+      },
+      {
+        "name": "DM Out 4",
+        "type": "LAN"
+      },
+      {
+        "name": "Audio Out",
+        "type": "AUDIO"
+      }
+    ]
+  },
+  {
+    "typeId": "airmedia_am3200",
+    "category": "video",
+    "name": "Crestron AirMedia AM-3200-WF (無線投屏及 BYOD 主機)",
+    "icon": "fa-wifi",
+    "ru": 0,
+    "poeWatts": 15,
+    "powerWatts": 15,
+    "price": 13800,
+    "resCap": "4K60",
+    "bwGbps": 0.15,
+    "inputs": [
+      {
+        "name": "HDMI In",
+        "type": "HDMI"
+      },
+      {
+        "name": "LAN PoE+",
+        "type": "LAN"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "HDMI Out 1",
+        "type": "HDMI"
+      },
+      {
+        "name": "HDMI Out 2",
+        "type": "HDMI"
+      },
+      {
+        "name": "Audio Out",
+        "type": "AUDIO"
+      }
+    ]
+  },
+  {
+    "typeId": "crestron_dsp1283",
+    "category": "audio",
+    "name": "Crestron Avia DSP-1283 (12x8 Dante Audio DSP)",
+    "icon": "fa-sliders",
+    "ru": 1,
+    "poeWatts": 0,
+    "powerWatts": 60,
+    "price": 24500,
+    "resCap": "N/A",
+    "bwGbps": 0.1,
+    "inputs": [
+      {
+        "name": "Mic/Line In 1",
+        "type": "AUDIO"
+      },
+      {
+        "name": "Mic/Line In 2",
+        "type": "AUDIO"
+      },
+      {
+        "name": "Dante In 1",
+        "type": "DANTE"
+      },
+      {
+        "name": "Dante In 2",
+        "type": "DANTE"
+      },
+      {
+        "name": "Control LAN",
+        "type": "LAN"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "Line Out 1",
+        "type": "AUDIO"
+      },
+      {
+        "name": "Line Out 2",
+        "type": "AUDIO"
+      },
+      {
+        "name": "Dante Out 1",
+        "type": "DANTE"
+      },
+      {
+        "name": "RS-232 Out",
+        "type": "RS232"
+      }
+    ]
+  },
+  {
+    "typeId": "crestron_cp4",
+    "category": "control",
+    "name": "Crestron CP4N (4-Series 雙網卡中控主機)",
+    "icon": "fa-gears",
+    "ru": 1,
+    "poeWatts": 0,
+    "powerWatts": 35,
+    "price": 19500,
+    "resCap": "N/A",
+    "bwGbps": 0,
+    "inputs": [
+      {
+        "name": "LAN In",
+        "type": "LAN"
+      },
+      {
+        "name": "Control Subnet",
+        "type": "LAN"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "COM 1 (RS-232)",
+        "type": "RS232"
+      },
+      {
+        "name": "COM 2 (RS-232)",
+        "type": "RS232"
+      },
+      {
+        "name": "COM 3 (RS-232)",
+        "type": "RS232"
+      },
+      {
+        "name": "Control LAN Out",
+        "type": "LAN"
+      }
+    ]
+  },
+  {
+    "typeId": "crestron_rmc4",
+    "category": "control",
+    "name": "Crestron RMC4 (4-Series 緊湊型房間中控主機)",
+    "icon": "fa-microchip",
+    "ru": 0,
+    "poeWatts": 15,
+    "powerWatts": 15,
+    "price": 7800,
+    "resCap": "N/A",
+    "bwGbps": 0,
+    "inputs": [
+      {
+        "name": "PoE LAN",
+        "type": "LAN"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "COM 1 (RS-232)",
+        "type": "RS232"
+      },
+      {
+        "name": "COM 2 (RS-232)",
+        "type": "RS232"
+      }
+    ]
+  },
+  {
+    "typeId": "touch_panel",
+    "category": "control",
+    "name": "Crestron TS-1070-B-S (10.1\" 桌面觸控屏)",
+    "icon": "fa-tablet-screen-button",
+    "ru": 0,
+    "poeWatts": 15,
+    "powerWatts": 15,
+    "price": 14200,
+    "resCap": "N/A",
+    "bwGbps": 0,
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "PoE LAN",
+        "type": "LAN"
+      }
+    ]
+  },
+  {
+    "typeId": "crestron_tsw770",
+    "category": "control",
+    "name": "Crestron TSW-770-B-S (7\" 掛牆觸控屏)",
+    "icon": "fa-mobile-screen",
+    "ru": 0,
+    "poeWatts": 15,
+    "powerWatts": 15,
+    "price": 9800,
+    "resCap": "N/A",
+    "bwGbps": 0,
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "PoE LAN",
+        "type": "LAN"
+      }
+    ]
+  },
+  {
+    "typeId": "extron_nav_e101",
+    "category": "video",
+    "name": "Extron NAV E 101 (1G Pro AVoIP Encoder)",
+    "icon": "fa-microchip",
+    "ru": 0,
+    "poeWatts": 15,
+    "powerWatts": 15,
+    "price": 9800,
+    "resCap": "4K60",
+    "bwGbps": 0.8,
+    "inputs": [
+      {
+        "name": "HDMI In",
+        "type": "HDMI"
+      },
+      {
+        "name": "Audio In",
+        "type": "AUDIO"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "NAV LAN Out",
+        "type": "LAN"
+      }
+    ]
+  },
+  {
+    "typeId": "extron_nav_sd101",
+    "category": "video",
+    "name": "Extron NAV SD 101 (1G Pro AVoIP Scaling Decoder)",
+    "icon": "fa-microchip",
+    "ru": 0,
+    "poeWatts": 15,
+    "powerWatts": 15,
+    "price": 9800,
+    "resCap": "4K60",
+    "bwGbps": 0,
+    "inputs": [
+      {
+        "name": "NAV LAN In",
+        "type": "LAN"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "HDMI Out",
+        "type": "HDMI"
+      },
+      {
+        "name": "Audio Out",
+        "type": "AUDIO"
+      },
+      {
+        "name": "RS-232 Out",
+        "type": "RS232"
+      }
+    ]
+  },
+  {
+    "typeId": "extron_dtp84",
+    "category": "video",
+    "name": "Extron DTP CrossPoint 84 4K (8x4 Scaling Presentation Matrix)",
+    "icon": "fa-table-cells",
+    "ru": 2,
+    "poeWatts": 0,
+    "powerWatts": 145,
+    "price": 46000,
+    "resCap": "4K60",
+    "bwGbps": 0,
+    "inputs": [
+      {
+        "name": "HDMI In 1",
+        "type": "HDMI"
+      },
+      {
+        "name": "HDMI In 2",
+        "type": "HDMI"
+      },
+      {
+        "name": "HDMI In 3",
+        "type": "HDMI"
+      },
+      {
+        "name": "DTP In 1",
+        "type": "LAN"
+      },
+      {
+        "name": "Mic/Line In 1",
+        "type": "AUDIO"
+      },
+      {
+        "name": "LAN Control",
+        "type": "LAN"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "DTP Out 1",
+        "type": "LAN"
+      },
+      {
+        "name": "DTP Out 2",
+        "type": "LAN"
+      },
+      {
+        "name": "HDMI Out 1",
+        "type": "HDMI"
+      },
+      {
+        "name": "HDMI Out 2",
+        "type": "HDMI"
+      },
+      {
+        "name": "Audio Out",
+        "type": "AUDIO"
+      }
+    ]
+  },
+  {
+    "typeId": "extron_in1808",
+    "category": "video",
+    "name": "Extron IN1808 IPCP MA 70 (8路 4K60 無縫演示切換器)",
+    "icon": "fa-shuffle",
+    "ru": 1,
+    "poeWatts": 0,
+    "powerWatts": 95,
+    "price": 28500,
+    "resCap": "4K60",
+    "bwGbps": 0,
+    "inputs": [
+      {
+        "name": "HDMI In 1",
+        "type": "HDMI"
+      },
+      {
+        "name": "HDMI In 2",
+        "type": "HDMI"
+      },
+      {
+        "name": "HDMI In 3",
+        "type": "HDMI"
+      },
+      {
+        "name": "DTP In 1",
+        "type": "LAN"
+      },
+      {
+        "name": "Mic/Line In",
+        "type": "AUDIO"
+      },
+      {
+        "name": "Control LAN",
+        "type": "LAN"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "DTP Out",
+        "type": "LAN"
+      },
+      {
+        "name": "HDMI Out 1",
+        "type": "HDMI"
+      },
+      {
+        "name": "HDMI Out 2",
+        "type": "HDMI"
+      },
+      {
+        "name": "Amp Speaker Out",
+        "type": "AUDIO"
+      },
+      {
+        "name": "COM 1 (RS-232)",
+        "type": "RS232"
+      }
+    ]
+  },
+  {
+    "typeId": "extron_dtp_tx",
+    "category": "video",
+    "name": "Extron DTP T SW4 HD 4K (4路 HDMI 轉 DTP 延長發射器)",
+    "icon": "fa-arrow-right-to-bracket",
+    "ru": 0,
+    "poeWatts": 0,
+    "powerWatts": 15,
+    "price": 5800,
+    "resCap": "4K60",
+    "bwGbps": 0,
+    "inputs": [
+      {
+        "name": "HDMI In 1",
+        "type": "HDMI"
+      },
+      {
+        "name": "HDMI In 2",
+        "type": "HDMI"
+      },
+      {
+        "name": "RS-232 Pass",
+        "type": "RS232"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "DTP Out",
+        "type": "LAN"
+      }
+    ]
+  },
+  {
+    "typeId": "extron_dtp_rx",
+    "category": "video",
+    "name": "Extron DTP HDMI 4K 330 Rx (DTP 長距離接收器)",
+    "icon": "fa-arrow-right-from-bracket",
+    "ru": 0,
+    "poeWatts": 0,
+    "powerWatts": 15,
+    "price": 4200,
+    "resCap": "4K60",
+    "bwGbps": 0,
+    "inputs": [
+      {
+        "name": "DTP In",
+        "type": "LAN"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "HDMI Out",
+        "type": "HDMI"
+      },
+      {
+        "name": "RS-232 Out",
+        "type": "RS232"
+      }
+    ]
+  },
+  {
+    "typeId": "extron_dmp128",
+    "category": "audio",
+    "name": "Extron DMP 128 Plus C V AT (12x8 Pro DSP w/ Dante & AEC)",
+    "icon": "fa-sliders",
+    "ru": 1,
+    "poeWatts": 0,
+    "powerWatts": 65,
+    "price": 24800,
+    "resCap": "N/A",
+    "bwGbps": 0.1,
+    "inputs": [
+      {
+        "name": "Mic/Line In 1",
+        "type": "AUDIO"
+      },
+      {
+        "name": "Mic/Line In 2",
+        "type": "AUDIO"
+      },
+      {
+        "name": "Dante In 1",
+        "type": "DANTE"
+      },
+      {
+        "name": "Dante In 2",
+        "type": "DANTE"
+      },
+      {
+        "name": "Control LAN",
+        "type": "LAN"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "Line Out 1",
+        "type": "AUDIO"
+      },
+      {
+        "name": "Line Out 2",
+        "type": "AUDIO"
+      },
+      {
+        "name": "Dante Out 1",
+        "type": "DANTE"
+      },
+      {
+        "name": "Dante Out 2",
+        "type": "DANTE"
+      }
+    ]
+  },
+  {
+    "typeId": "extron_ipcp_pro",
+    "category": "control",
+    "name": "Extron IPCP Pro 550 xi (機櫃型中央控制處理器)",
+    "icon": "fa-gears",
+    "ru": 1,
+    "poeWatts": 0,
+    "powerWatts": 30,
+    "price": 16800,
+    "resCap": "N/A",
+    "bwGbps": 0,
+    "inputs": [
+      {
+        "name": "LAN In",
+        "type": "LAN"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "COM 1 (RS-232)",
+        "type": "RS232"
+      },
+      {
+        "name": "COM 2 (RS-232)",
+        "type": "RS232"
+      },
+      {
+        "name": "COM 3 (RS-232)",
+        "type": "RS232"
+      },
+      {
+        "name": "AV LAN Out",
+        "type": "LAN"
+      }
+    ]
+  },
+  {
+    "typeId": "extron_tlp_pro1025",
+    "category": "control",
+    "name": "Extron TLP Pro 1025T (10\" TouchLink Pro 桌面觸控屏)",
+    "icon": "fa-tablet-screen-button",
+    "ru": 0,
+    "poeWatts": 15,
+    "powerWatts": 15,
+    "price": 13500,
+    "resCap": "N/A",
+    "bwGbps": 0,
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "PoE LAN",
+        "type": "LAN"
+      }
+    ]
+  },
+  {
+    "typeId": "wyrestorm_nhd500_tx",
+    "category": "video",
+    "name": "WyreStorm NHD-500-TX (NetworkHD 500 JPEG-XS 4K60 Encoder)",
+    "icon": "fa-microchip",
+    "ru": 0,
+    "poeWatts": 15,
+    "powerWatts": 15,
+    "price": 7800,
+    "resCap": "4K60",
+    "bwGbps": 0.5,
+    "inputs": [
+      {
+        "name": "HDMI In",
+        "type": "HDMI"
+      },
+      {
+        "name": "Audio In",
+        "type": "AUDIO"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "NHD PoE Out",
+        "type": "LAN"
+      },
+      {
+        "name": "Dante Out",
+        "type": "DANTE"
+      }
+    ]
+  },
+  {
+    "typeId": "wyrestorm_nhd500_rx",
+    "category": "video",
+    "name": "WyreStorm NHD-500-RX (NetworkHD 500 4K60 Decoder)",
+    "icon": "fa-microchip",
+    "ru": 0,
+    "poeWatts": 15,
+    "powerWatts": 15,
+    "price": 7800,
+    "resCap": "4K60",
+    "bwGbps": 0,
+    "inputs": [
+      {
+        "name": "NHD PoE In",
+        "type": "LAN"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "HDMI Out",
+        "type": "HDMI"
+      },
+      {
+        "name": "Audio Out",
+        "type": "AUDIO"
+      },
+      {
+        "name": "RS-232 Out",
+        "type": "RS232"
+      }
+    ]
+  },
+  {
+    "typeId": "wyrestorm_nhd_ctl",
+    "category": "control",
+    "name": "WyreStorm NHD-CTL-PRO (NetworkHD 系統控制主機)",
+    "icon": "fa-server",
+    "ru": 1,
+    "poeWatts": 0,
+    "powerWatts": 25,
+    "price": 8500,
+    "resCap": "N/A",
+    "bwGbps": 0,
+    "inputs": [
+      {
+        "name": "Control LAN",
+        "type": "LAN"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "AVoIP LAN",
+        "type": "LAN"
+      }
+    ]
+  },
+  {
+    "typeId": "wyrestorm_mx0808",
+    "category": "video",
+    "name": "WyreStorm MX-0808-HDBT-H2XC (8x8 4K HDBaseT & Audio Matrix)",
+    "icon": "fa-border-all",
+    "ru": 2,
+    "poeWatts": 0,
+    "powerWatts": 110,
+    "price": 32000,
+    "resCap": "4K60",
+    "bwGbps": 0,
+    "inputs": [
+      {
+        "name": "HDMI In 1",
+        "type": "HDMI"
+      },
+      {
+        "name": "HDMI In 2",
+        "type": "HDMI"
+      },
+      {
+        "name": "HDMI In 3",
+        "type": "HDMI"
+      },
+      {
+        "name": "HDMI In 4",
+        "type": "HDMI"
+      },
+      {
+        "name": "Control LAN",
+        "type": "LAN"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "HDBT Out 1",
+        "type": "LAN"
+      },
+      {
+        "name": "HDBT Out 2",
+        "type": "LAN"
+      },
+      {
+        "name": "HDMI Out 1",
+        "type": "HDMI"
+      },
+      {
+        "name": "HDMI Out 2",
+        "type": "HDMI"
+      },
+      {
+        "name": "Audio Out",
+        "type": "AUDIO"
+      }
+    ]
+  },
+  {
+    "typeId": "wyrestorm_sw620",
+    "category": "video",
+    "name": "WyreStorm SW-620-TX-W (6x2 BYOD 無線及 USB-C 演示切換器)",
+    "icon": "fa-shuffle",
+    "ru": 1,
+    "poeWatts": 0,
+    "powerWatts": 45,
+    "price": 11800,
+    "resCap": "4K60",
+    "bwGbps": 0.1,
+    "inputs": [
+      {
+        "name": "USB-C In 1",
+        "type": "HDMI"
+      },
+      {
+        "name": "HDMI In 2",
+        "type": "HDMI"
+      },
+      {
+        "name": "HDMI In 3",
+        "type": "HDMI"
+      },
+      {
+        "name": "Control LAN",
+        "type": "LAN"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "HDMI Out",
+        "type": "HDMI"
+      },
+      {
+        "name": "HDBT Out",
+        "type": "LAN"
+      },
+      {
+        "name": "Audio Out",
+        "type": "AUDIO"
+      }
+    ]
+  },
+  {
+    "typeId": "wyrestorm_syn_tp10",
+    "category": "control",
+    "name": "WyreStorm SYN-TP10 (10.1\" Sygma PoE 觸控控制屏)",
+    "icon": "fa-tablet-screen-button",
+    "ru": 0,
+    "poeWatts": 15,
+    "powerWatts": 15,
+    "price": 7200,
+    "resCap": "N/A",
+    "bwGbps": 0,
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "PoE LAN",
+        "type": "LAN"
+      }
+    ]
+  },
+  {
+    "typeId": "kramer_kds_en7",
+    "category": "video",
+    "name": "Kramer KDS-EN7 (4K60 4:4:4 AVoIP Encoder)",
+    "icon": "fa-microchip",
+    "ru": 0,
+    "poeWatts": 15,
+    "powerWatts": 15,
+    "price": 8200,
+    "resCap": "4K60",
+    "bwGbps": 0.85,
+    "inputs": [
+      {
+        "name": "HDMI In",
+        "type": "HDMI"
+      },
+      {
+        "name": "Audio In",
+        "type": "AUDIO"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "KDS PoE Out",
+        "type": "LAN"
+      },
+      {
+        "name": "HDMI Loop Out",
+        "type": "HDMI"
+      }
+    ]
+  },
+  {
+    "typeId": "kramer_kds_dec7",
+    "category": "video",
+    "name": "Kramer KDS-DEC7 (4K60 4:4:4 AVoIP Decoder)",
+    "icon": "fa-microchip",
+    "ru": 0,
+    "poeWatts": 15,
+    "powerWatts": 15,
+    "price": 8200,
+    "resCap": "4K60",
+    "bwGbps": 0,
+    "inputs": [
+      {
+        "name": "KDS PoE In",
+        "type": "LAN"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "HDMI Out",
+        "type": "HDMI"
+      },
+      {
+        "name": "Audio Out",
+        "type": "AUDIO"
+      },
+      {
+        "name": "RS-232 Out",
+        "type": "RS232"
+      }
+    ]
+  },
+  {
+    "typeId": "kramer_vs88",
+    "category": "video",
+    "name": "Kramer VS-88H2 (8x8 4K60 HDR HDMI Matrix Switcher)",
+    "icon": "fa-border-all",
+    "ru": 1,
+    "poeWatts": 0,
+    "powerWatts": 55,
+    "price": 21500,
+    "resCap": "4K60",
+    "bwGbps": 0,
+    "inputs": [
+      {
+        "name": "HDMI In 1",
+        "type": "HDMI"
+      },
+      {
+        "name": "HDMI In 2",
+        "type": "HDMI"
+      },
+      {
+        "name": "HDMI In 3",
+        "type": "HDMI"
+      },
+      {
+        "name": "HDMI In 4",
+        "type": "HDMI"
+      },
+      {
+        "name": "Control LAN",
+        "type": "LAN"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "HDMI Out 1",
+        "type": "HDMI"
+      },
+      {
+        "name": "HDMI Out 2",
+        "type": "HDMI"
+      },
+      {
+        "name": "HDMI Out 3",
+        "type": "HDMI"
+      },
+      {
+        "name": "HDMI Out 4",
+        "type": "HDMI"
+      }
+    ]
+  },
+  {
+    "typeId": "kramer_vp529",
+    "category": "video",
+    "name": "Kramer VP-529 (4K60 Presentation Switcher / Scaler)",
+    "icon": "fa-shuffle",
+    "ru": 1,
+    "poeWatts": 0,
+    "powerWatts": 45,
+    "price": 15800,
+    "resCap": "4K60",
+    "bwGbps": 0,
+    "inputs": [
+      {
+        "name": "USB-C In 1",
+        "type": "HDMI"
+      },
+      {
+        "name": "HDMI In 2",
+        "type": "HDMI"
+      },
+      {
+        "name": "HDMI In 3",
+        "type": "HDMI"
+      },
+      {
+        "name": "HDBT In",
+        "type": "LAN"
+      },
+      {
+        "name": "Mic/Line In",
+        "type": "AUDIO"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "HDMI Out",
+        "type": "HDMI"
+      },
+      {
+        "name": "HDBT Out",
+        "type": "LAN"
+      },
+      {
+        "name": "Audio Out",
+        "type": "AUDIO"
+      },
+      {
+        "name": "RS-232 Out",
+        "type": "RS232"
+      }
+    ]
+  },
+  {
+    "typeId": "matrix_4x2",
+    "category": "video",
+    "name": "Kramer VP-529 / Crestron HD-MD4X2 (4x2 4K60 Matrix Switcher)",
+    "icon": "fa-shuffle",
+    "ru": 1,
+    "poeWatts": 0,
+    "powerWatts": 35,
+    "price": 9800,
+    "resCap": "4K60",
+    "bwGbps": 0,
+    "inputs": [
+      {
+        "name": "HDMI In 1",
+        "type": "HDMI"
+      },
+      {
+        "name": "HDMI In 2",
+        "type": "HDMI"
+      },
+      {
+        "name": "LAN Control",
+        "type": "LAN"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "HDMI Out A",
+        "type": "HDMI"
+      },
+      {
+        "name": "HDMI Out B",
+        "type": "HDMI"
+      },
+      {
+        "name": "Audio Out",
+        "type": "AUDIO"
+      }
+    ]
+  },
+  {
+    "typeId": "kramer_afm20",
+    "category": "audio",
+    "name": "Kramer AFM-20DSP (20-Port Audio Matrix DSP w/ Dante)",
+    "icon": "fa-sliders",
+    "ru": 1,
+    "poeWatts": 0,
+    "powerWatts": 65,
+    "price": 22800,
+    "resCap": "N/A",
+    "bwGbps": 0.1,
+    "inputs": [
+      {
+        "name": "Mic/Line In 1",
+        "type": "AUDIO"
+      },
+      {
+        "name": "Mic/Line In 2",
+        "type": "AUDIO"
+      },
+      {
+        "name": "Dante In 1",
+        "type": "DANTE"
+      },
+      {
+        "name": "Dante In 2",
+        "type": "DANTE"
+      },
+      {
+        "name": "Control LAN",
+        "type": "LAN"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "Line Out 1",
+        "type": "AUDIO"
+      },
+      {
+        "name": "Line Out 2",
+        "type": "AUDIO"
+      },
+      {
+        "name": "Dante Out 1",
+        "type": "DANTE"
+      },
+      {
+        "name": "HDMI Embed Out",
+        "type": "HDMI"
+      }
+    ]
+  },
+  {
+    "typeId": "kramer_sl280",
+    "category": "control",
+    "name": "Kramer SL-280 (Master Room Controller 中控主機)",
+    "icon": "fa-gears",
+    "ru": 1,
+    "poeWatts": 0,
+    "powerWatts": 25,
+    "price": 11500,
+    "resCap": "N/A",
+    "bwGbps": 0,
+    "inputs": [
+      {
+        "name": "Control LAN",
+        "type": "LAN"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "RS-232 1",
+        "type": "RS232"
+      },
+      {
+        "name": "RS-232 2",
+        "type": "RS232"
+      },
+      {
+        "name": "RS-232 3",
+        "type": "RS232"
+      }
+    ]
+  },
+  {
+    "typeId": "kramer_kt1010",
+    "category": "control",
+    "name": "Kramer KT-1010 (10\" 桌面/掛牆 PoE 觸控屏)",
+    "icon": "fa-tablet-screen-button",
+    "ru": 0,
+    "poeWatts": 15,
+    "powerWatts": 15,
+    "price": 9600,
+    "resCap": "N/A",
+    "bwGbps": 0,
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "PoE LAN",
+        "type": "LAN"
+      }
+    ]
+  },
+  {
+    "typeId": "qsys_core",
+    "category": "audio",
+    "name": "Shure IntelliMix P300 (Audio Conferencing Processor DSP)",
+    "icon": "fa-sliders",
+    "ru": 1,
+    "poeWatts": 15,
+    "powerWatts": 20,
+    "price": 15800,
+    "resCap": "N/A",
+    "bwGbps": 0.1,
+    "inputs": [
+      {
+        "name": "Dante In 1",
+        "type": "DANTE"
+      },
+      {
+        "name": "Dante In 2",
+        "type": "DANTE"
+      },
+      {
+        "name": "Dante In 3",
+        "type": "DANTE"
+      },
+      {
+        "name": "Line In 1",
+        "type": "AUDIO"
+      },
+      {
+        "name": "Control LAN",
+        "type": "LAN"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "Line Out 1",
+        "type": "AUDIO"
+      },
+      {
+        "name": "Line Out 2",
+        "type": "AUDIO"
+      },
+      {
+        "name": "Dante Out 1",
+        "type": "DANTE"
+      },
+      {
+        "name": "USB Audio Out",
+        "type": "HDMI"
+      }
+    ]
+  },
+  {
+    "typeId": "shure_aniusb",
+    "category": "audio",
+    "name": "Shure ANIUSB-MATRIX (Dante 轉 USB 音訊介面)",
+    "icon": "fa-plug-circle-bolt",
+    "ru": 0,
+    "poeWatts": 15,
+    "powerWatts": 15,
+    "price": 6800,
+    "resCap": "N/A",
+    "bwGbps": 0.05,
+    "inputs": [
+      {
+        "name": "Dante In",
+        "type": "DANTE"
+      },
+      {
+        "name": "Analog In",
+        "type": "AUDIO"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "USB Out (To PC)",
+        "type": "HDMI"
+      },
+      {
+        "name": "Analog Out",
+        "type": "AUDIO"
+      }
+    ]
+  },
+  {
+    "typeId": "ceiling_mic",
+    "category": "audio",
+    "name": "Shure MXA920 (天花陣列咪 Ceiling Array Mic)",
+    "icon": "fa-bullseye",
+    "ru": 0,
+    "poeWatts": 18,
+    "powerWatts": 18,
+    "price": 29500,
+    "resCap": "N/A",
+    "bwGbps": 0.05,
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "Dante / PoE+ Out",
+        "type": "DANTE"
+      }
+    ]
+  },
+  {
+    "typeId": "shure_mxa710",
+    "category": "audio",
+    "name": "Shure MXA710-4FT (線性陣列咪 Linear Array Mic)",
+    "icon": "fa-ruler-horizontal",
+    "ru": 0,
+    "poeWatts": 15,
+    "powerWatts": 15,
+    "price": 16500,
+    "resCap": "N/A",
+    "bwGbps": 0.05,
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "Dante / PoE Out",
+        "type": "DANTE"
+      }
+    ]
+  },
+  {
+    "typeId": "shure_mxa310",
+    "category": "audio",
+    "name": "Shure MXA310 (桌面介面陣列咪 Table Array Boundary Mic)",
+    "icon": "fa-circle-dot",
+    "ru": 0,
+    "poeWatts": 15,
+    "powerWatts": 15,
+    "price": 7800,
+    "resCap": "N/A",
+    "bwGbps": 0.05,
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "Dante / PoE Out",
+        "type": "DANTE"
+      }
+    ]
+  },
+  {
+    "typeId": "shure_ulxd",
+    "category": "audio",
+    "name": "Shure ULXD4Q (四通道數碼無線咪接收機 Quad Receiver)",
+    "icon": "fa-microphone-lines",
+    "ru": 1,
+    "poeWatts": 0,
+    "powerWatts": 45,
+    "price": 36000,
+    "resCap": "N/A",
+    "bwGbps": 0.05,
+    "inputs": [
+      {
+        "name": "RF Antenna In A",
+        "type": "SDI"
+      },
+      {
+        "name": "RF Antenna In B",
+        "type": "SDI"
+      },
+      {
+        "name": "Control LAN",
+        "type": "LAN"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "Dante Primary",
+        "type": "DANTE"
+      },
+      {
+        "name": "Dante Secondary",
+        "type": "DANTE"
+      },
+      {
+        "name": "XLR Out 1",
+        "type": "AUDIO"
+      },
+      {
+        "name": "XLR Out 2",
+        "type": "AUDIO"
+      }
+    ]
+  },
+  {
+    "typeId": "shure_mxw_apt8",
+    "category": "audio",
+    "name": "Shure MXWAPT8 (8通道 Microflex Wireless 收發天線基站)",
+    "icon": "fa-tower-broadcast",
+    "ru": 0,
+    "poeWatts": 15,
+    "powerWatts": 15,
+    "price": 24500,
+    "resCap": "N/A",
+    "bwGbps": 0.05,
+    "inputs": [
+      {
+        "name": "Wireless RF Link",
+        "type": "SDI"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "Dante / PoE+ Out",
+        "type": "DANTE"
+      }
+    ]
+  },
+  {
+    "typeId": "shure_handheld",
+    "category": "audio",
+    "name": "Shure ULXD2/SM58 或 MXW2 (無線手持咪 Handheld Mic)",
+    "icon": "fa-microphone",
+    "ru": 0,
+    "poeWatts": 0,
+    "powerWatts": 0,
+    "price": 4800,
+    "resCap": "N/A",
+    "bwGbps": 0,
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "Wireless RF Out",
+        "type": "SDI"
+      }
+    ]
+  },
+  {
+    "typeId": "shure_beltpack",
+    "category": "audio",
+    "name": "Shure ULXD1 或 MXW1 (無線腰包發射器 Beltpack + Lavalier)",
+    "icon": "fa-id-badge",
+    "ru": 0,
+    "poeWatts": 0,
+    "powerWatts": 0,
+    "price": 4600,
+    "resCap": "N/A",
+    "bwGbps": 0,
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "Wireless RF Out",
+        "type": "SDI"
+      }
+    ]
+  },
+  {
+    "typeId": "shure_boundary_wl",
+    "category": "audio",
+    "name": "Shure MXW6/C (無線介面咪 Wireless Boundary Mic)",
+    "icon": "fa-square-rss",
+    "ru": 0,
+    "poeWatts": 0,
+    "powerWatts": 0,
+    "price": 4900,
+    "resCap": "N/A",
+    "bwGbps": 0,
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "Wireless RF Out",
+        "type": "SDI"
+      }
+    ]
+  },
+  {
+    "typeId": "shure_sbc220",
+    "category": "audio",
+    "name": "Shure SBC220 / SBC800 (聯網無線咪充電座 Charging Station)",
+    "icon": "fa-battery-charging",
+    "ru": 0,
+    "poeWatts": 0,
+    "powerWatts": 35,
+    "price": 4200,
+    "resCap": "N/A",
+    "bwGbps": 0,
+    "inputs": [
+      {
+        "name": "Monitor LAN",
+        "type": "LAN"
+      }
+    ],
+    "outputs": []
+  },
+  {
+    "typeId": "shure_ua844",
+    "category": "audio",
+    "name": "Shure UA844+SWB (UHF 主動式無線咪天線分配器 + 2對指向天線)",
+    "icon": "fa-satellite-dish",
+    "ru": 1,
+    "poeWatts": 0,
+    "powerWatts": 25,
+    "price": 6800,
+    "resCap": "N/A",
+    "bwGbps": 0,
+    "inputs": [
+      {
+        "name": "Paddle Antenna A",
+        "type": "SDI"
+      },
+      {
+        "name": "Paddle Antenna B",
+        "type": "SDI"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "RF Out 1",
+        "type": "SDI"
+      },
+      {
+        "name": "RF Out 2",
+        "type": "SDI"
+      }
+    ]
+  },
+  {
+    "typeId": "shure_mxn5w",
+    "category": "audio",
+    "name": "Shure MXN5W-C (PoE Dante 網絡天花喇叭)",
+    "icon": "fa-volume-high",
+    "ru": 0,
+    "poeWatts": 25,
+    "powerWatts": 25,
+    "price": 5400,
+    "resCap": "N/A",
+    "bwGbps": 0.02,
+    "inputs": [
+      {
+        "name": "Dante / PoE+ In",
+        "type": "DANTE"
+      }
+    ],
+    "outputs": []
+  },
+  {
+    "typeId": "sennheiser_tcc2",
+    "category": "audio",
+    "name": "Sennheiser TeamConnect Ceiling 2 (TCC2 天花陣列咪)",
+    "icon": "fa-bullseye",
+    "ru": 0,
+    "poeWatts": 15,
+    "powerWatts": 15,
+    "price": 27800,
+    "resCap": "N/A",
+    "bwGbps": 0.05,
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "Dante PoE Out",
+        "type": "DANTE"
+      },
+      {
+        "name": "Analog Audio Out",
+        "type": "AUDIO"
+      }
+    ]
+  },
+  {
+    "typeId": "sennheiser_tccm",
+    "category": "audio",
+    "name": "Sennheiser TeamConnect Ceiling Medium (TCCM 中型天花咪)",
+    "icon": "fa-circle-nodes",
+    "ru": 0,
+    "poeWatts": 15,
+    "powerWatts": 15,
+    "price": 18500,
+    "resCap": "N/A",
+    "bwGbps": 0.05,
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "Dante PoE Out",
+        "type": "DANTE"
+      },
+      {
+        "name": "Analog Out",
+        "type": "AUDIO"
+      }
+    ]
+  },
+  {
+    "typeId": "sennheiser_ewdx_em4",
+    "category": "audio",
+    "name": "Sennheiser EW-DX EM 4 Dante (四通道數碼無線咪接收機)",
+    "icon": "fa-microphone-lines",
+    "ru": 1,
+    "poeWatts": 0,
+    "powerWatts": 40,
+    "price": 32500,
+    "resCap": "N/A",
+    "bwGbps": 0.05,
+    "inputs": [
+      {
+        "name": "RF Antenna In A",
+        "type": "SDI"
+      },
+      {
+        "name": "RF Antenna In B",
+        "type": "SDI"
+      },
+      {
+        "name": "Control LAN",
+        "type": "LAN"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "Dante Primary",
+        "type": "DANTE"
+      },
+      {
+        "name": "Dante Secondary",
+        "type": "DANTE"
+      },
+      {
+        "name": "XLR Out 1",
+        "type": "AUDIO"
+      },
+      {
+        "name": "XLR Out 2",
+        "type": "AUDIO"
+      }
+    ]
+  },
+  {
+    "typeId": "sennheiser_skm",
+    "category": "audio",
+    "name": "Sennheiser EW-DX SKM-S (無線手持咪 Handheld Mic)",
+    "icon": "fa-microphone",
+    "ru": 0,
+    "poeWatts": 0,
+    "powerWatts": 0,
+    "price": 4500,
+    "resCap": "N/A",
+    "bwGbps": 0,
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "Wireless RF Out",
+        "type": "SDI"
+      }
+    ]
+  },
+  {
+    "typeId": "sennheiser_sk",
+    "category": "audio",
+    "name": "Sennheiser EW-DX SK (無線腰包發射器 Beltpack)",
+    "icon": "fa-id-badge",
+    "ru": 0,
+    "poeWatts": 0,
+    "powerWatts": 0,
+    "price": 4300,
+    "resCap": "N/A",
+    "bwGbps": 0,
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "Wireless RF Out",
+        "type": "SDI"
+      }
+    ]
+  },
+  {
+    "typeId": "sennheiser_ boundary",
+    "category": "audio",
+    "name": "Sennheiser SL Tablestand 153-S DW (無線介面/鵝頸咪座)",
+    "icon": "fa-square-rss",
+    "ru": 0,
+    "poeWatts": 0,
+    "powerWatts": 0,
+    "price": 5200,
+    "resCap": "N/A",
+    "bwGbps": 0,
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "Wireless RF Out",
+        "type": "SDI"
+      }
+    ]
+  },
+  {
+    "typeId": "sennheiser_chg70n",
+    "category": "audio",
+    "name": "Sennheiser CHG 70N-C (聯網無線咪充電座 Charging Station)",
+    "icon": "fa-battery-charging",
+    "ru": 0,
+    "poeWatts": 15,
+    "powerWatts": 30,
+    "price": 4600,
+    "resCap": "N/A",
+    "bwGbps": 0,
+    "inputs": [
+      {
+        "name": "PoE LAN",
+        "type": "LAN"
+      }
+    ],
+    "outputs": []
+  },
+  {
+    "typeId": "sennheiser_asa",
+    "category": "audio",
+    "name": "Sennheiser EW-D ASA (主動式天線分配器 Antenna Splitter)",
+    "icon": "fa-satellite-dish",
+    "ru": 1,
+    "poeWatts": 0,
+    "powerWatts": 20,
+    "price": 5800,
+    "resCap": "N/A",
+    "bwGbps": 0,
+    "inputs": [
+      {
+        "name": "Antenna A In",
+        "type": "SDI"
+      },
+      {
+        "name": "Antenna B In",
+        "type": "SDI"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "RF Out 1",
+        "type": "SDI"
+      },
+      {
+        "name": "RF Out 2",
+        "type": "SDI"
+      }
+    ]
+  },
+  {
+    "typeId": "di_box",
+    "category": "audio",
+    "name": "Radial ProAV2 被動式 DI Box (立體聲隔離變壓器)",
+    "icon": "fa-shield-virus",
+    "ru": 0,
+    "poeWatts": 0,
+    "powerWatts": 0,
+    "price": 1650,
+    "resCap": "N/A",
+    "bwGbps": 0,
+    "inputs": [
+      {
+        "name": "3.5mm Audio In",
+        "type": "AUDIO"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "Balanced XLR Out",
+        "type": "AUDIO"
+      }
+    ]
+  },
+  {
+    "typeId": "power_amp",
+    "category": "audio",
+    "name": "專業後級功放 Power Amplifier (待填牌子及通道瓦數)",
+    "icon": "fa-volume-high",
+    "ru": 2,
+    "poeWatts": 0,
+    "powerWatts": 550,
+    "price": 15000,
+    "resCap": "N/A",
+    "bwGbps": 0,
+    "inputs": [
+      {
+        "name": "Line In 1",
+        "type": "AUDIO"
+      },
+      {
+        "name": "Line In 2",
+        "type": "AUDIO"
+      },
+      {
+        "name": "Dante In",
+        "type": "DANTE"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "Speaker Out 1",
+        "type": "AUDIO"
+      },
+      {
+        "name": "Speaker Out 2",
+        "type": "AUDIO"
+      }
+    ]
+  },
+  {
+    "typeId": "line_array",
+    "category": "audio",
+    "name": "擴聲喇叭系統 Speakers (天花喇叭 / 壁掛喇叭 - 待填數量)",
+    "icon": "fa-bullhorn",
+    "ru": 0,
+    "poeWatts": 0,
+    "powerWatts": 0,
+    "price": 12000,
+    "resCap": "N/A",
+    "bwGbps": 0,
+    "inputs": [
+      {
+        "name": "Speaker In 1",
+        "type": "AUDIO"
+      },
+      {
+        "name": "Speaker In 2",
+        "type": "AUDIO"
+      }
+    ],
+    "outputs": []
+  },
+  {
+    "typeId": "sw_8p_poe",
+    "category": "network",
+    "name": "Netgear M4250-10G2F-PoE+ (GSM4212P - 8x1G PoE+ 125W + 2xSFP)",
+    "icon": "fa-network-wired",
+    "isSwitch": true,
+    "totalPorts": 10,
+    "poeBudget": 125,
+    "ru": 1,
+    "poeWatts": 0,
+    "powerWatts": 155,
+    "price": 6800,
+    "resCap": "4K60",
+    "bwGbps": 0,
+    "inputs": [
+      {
+        "name": "Port 1",
+        "type": "LAN"
+      },
+      {
+        "name": "Port 2",
+        "type": "LAN"
+      },
+      {
+        "name": "Port 3",
+        "type": "LAN"
+      },
+      {
+        "name": "Port 4",
+        "type": "LAN"
+      },
+      {
+        "name": "Port 5",
+        "type": "LAN"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "Port 6",
+        "type": "LAN"
+      },
+      {
+        "name": "Port 7",
+        "type": "LAN"
+      },
+      {
+        "name": "Port 8",
+        "type": "LAN"
+      },
+      {
+        "name": "SFP 9",
+        "type": "FIBER"
+      },
+      {
+        "name": "SFP 10",
+        "type": "FIBER"
+      }
+    ]
+  },
+  {
+    "typeId": "netgear_m4250_16xf",
+    "category": "network",
+    "name": "Netgear M4250-10G2XF-PoE+ (GSM4212PX - 8x1G PoE+ 240W + 2x10G SFP+)",
+    "icon": "fa-network-wired",
+    "isSwitch": true,
+    "totalPorts": 12,
+    "poeBudget": 240,
+    "ru": 1,
+    "poeWatts": 0,
+    "powerWatts": 280,
+    "price": 9200,
+    "resCap": "4K60",
+    "bwGbps": 0,
+    "inputs": [
+      {
+        "name": "Port 1",
+        "type": "LAN"
+      },
+      {
+        "name": "Port 2",
+        "type": "LAN"
+      },
+      {
+        "name": "Port 3",
+        "type": "LAN"
+      },
+      {
+        "name": "Port 4",
+        "type": "LAN"
+      },
+      {
+        "name": "Port 5",
+        "type": "LAN"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "Port 6",
+        "type": "LAN"
+      },
+      {
+        "name": "Port 7",
+        "type": "LAN"
+      },
+      {
+        "name": "Port 8",
+        "type": "LAN"
+      },
+      {
+        "name": "SFP+ 11",
+        "type": "FIBER"
+      },
+      {
+        "name": "SFP+ 12",
+        "type": "FIBER"
+      }
+    ]
+  },
+  {
+    "typeId": "netgear_m4250",
+    "category": "network",
+    "name": "Netgear M4250-26G4F-PoE+ (GSM4230P - 24x1G PoE+ 300W + 4xSFP)",
+    "icon": "fa-network-wired",
+    "isSwitch": true,
+    "totalPorts": 26,
+    "poeBudget": 300,
+    "ru": 1,
+    "poeWatts": 0,
+    "powerWatts": 380,
+    "price": 16500,
+    "resCap": "4K60",
+    "bwGbps": 0,
+    "inputs": [
+      {
+        "name": "Port 1",
+        "type": "LAN"
+      },
+      {
+        "name": "Port 2",
+        "type": "LAN"
+      },
+      {
+        "name": "Port 3",
+        "type": "LAN"
+      },
+      {
+        "name": "Port 4",
+        "type": "LAN"
+      },
+      {
+        "name": "Port 5",
+        "type": "LAN"
+      },
+      {
+        "name": "Port 6",
+        "type": "LAN"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "Port 7",
+        "type": "LAN"
+      },
+      {
+        "name": "Port 8",
+        "type": "LAN"
+      },
+      {
+        "name": "Port 9",
+        "type": "LAN"
+      },
+      {
+        "name": "Port 10",
+        "type": "LAN"
+      },
+      {
+        "name": "Port 11",
+        "type": "LAN"
+      },
+      {
+        "name": "SFP 25",
+        "type": "FIBER"
+      }
+    ]
+  },
+  {
+    "typeId": "netgear_m4250_26xf",
+    "category": "network",
+    "name": "Netgear M4250-26G4XF-PoE+ (GSM4230PX - 24x1G PoE+ 480W + 4x10G SFP+)",
+    "icon": "fa-network-wired",
+    "isSwitch": true,
+    "totalPorts": 26,
+    "poeBudget": 480,
+    "ru": 1,
+    "poeWatts": 0,
+    "powerWatts": 560,
+    "price": 21800,
+    "resCap": "4K60",
+    "bwGbps": 0,
+    "inputs": [
+      {
+        "name": "Port 1",
+        "type": "LAN"
+      },
+      {
+        "name": "Port 2",
+        "type": "LAN"
+      },
+      {
+        "name": "Port 3",
+        "type": "LAN"
+      },
+      {
+        "name": "Port 4",
+        "type": "LAN"
+      },
+      {
+        "name": "Port 5",
+        "type": "LAN"
+      },
+      {
+        "name": "Port 6",
+        "type": "LAN"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "Port 7",
+        "type": "LAN"
+      },
+      {
+        "name": "Port 8",
+        "type": "LAN"
+      },
+      {
+        "name": "Port 9",
+        "type": "LAN"
+      },
+      {
+        "name": "Port 10",
+        "type": "LAN"
+      },
+      {
+        "name": "SFP+ 25",
+        "type": "FIBER"
+      },
+      {
+        "name": "SFP+ 26",
+        "type": "FIBER"
+      }
+    ]
+  },
+  {
+    "typeId": "cisco_c9300",
+    "category": "network",
+    "name": "Netgear M4250-40G8XF-PoE+ (GSM4248PX - 40x1G PoE+ 960W + 8x10G SFP+)",
+    "icon": "fa-server",
+    "isSwitch": true,
+    "totalPorts": 48,
+    "poeBudget": 960,
+    "ru": 1,
+    "poeWatts": 0,
+    "powerWatts": 1100,
+    "price": 34500,
+    "resCap": "4K60",
+    "bwGbps": 0,
+    "inputs": [
+      {
+        "name": "Port 1",
+        "type": "LAN"
+      },
+      {
+        "name": "Port 2",
+        "type": "LAN"
+      },
+      {
+        "name": "Port 3",
+        "type": "LAN"
+      },
+      {
+        "name": "Port 4",
+        "type": "LAN"
+      },
+      {
+        "name": "Port 5",
+        "type": "LAN"
+      },
+      {
+        "name": "Port 6",
+        "type": "LAN"
+      },
+      {
+        "name": "Port 7",
+        "type": "LAN"
+      },
+      {
+        "name": "Port 8",
+        "type": "LAN"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "Port 9",
+        "type": "LAN"
+      },
+      {
+        "name": "Port 10",
+        "type": "LAN"
+      },
+      {
+        "name": "Port 11",
+        "type": "LAN"
+      },
+      {
+        "name": "Port 12",
+        "type": "LAN"
+      },
+      {
+        "name": "Port 13",
+        "type": "LAN"
+      },
+      {
+        "name": "Port 14",
+        "type": "LAN"
+      },
+      {
+        "name": "SFP+ 41",
+        "type": "FIBER"
+      },
+      {
+        "name": "SFP+ 42",
+        "type": "FIBER"
+      }
+    ]
+  },
+  {
+    "typeId": "netgear_m4350",
+    "category": "network",
+    "name": "Netgear M4350-24X4V (XSM4328CV - 24x10G PoE++ 720W + 4x25G SFP28)",
+    "icon": "fa-server",
+    "isSwitch": true,
+    "totalPorts": 28,
+    "poeBudget": 720,
+    "ru": 1,
+    "poeWatts": 0,
+    "powerWatts": 880,
+    "price": 52000,
+    "resCap": "4K60",
+    "bwGbps": 0,
+    "inputs": [
+      {
+        "name": "10G Port 1",
+        "type": "LAN"
+      },
+      {
+        "name": "10G Port 2",
+        "type": "LAN"
+      },
+      {
+        "name": "10G Port 3",
+        "type": "LAN"
+      },
+      {
+        "name": "10G Port 4",
+        "type": "LAN"
+      },
+      {
+        "name": "10G Port 5",
+        "type": "LAN"
+      },
+      {
+        "name": "10G Port 6",
+        "type": "LAN"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "10G Port 7",
+        "type": "LAN"
+      },
+      {
+        "name": "10G Port 8",
+        "type": "LAN"
+      },
+      {
+        "name": "10G Port 9",
+        "type": "LAN"
+      },
+      {
+        "name": "10G Port 10",
+        "type": "LAN"
+      },
+      {
+        "name": "25G SFP28 25",
+        "type": "FIBER"
+      },
+      {
+        "name": "25G SFP28 26",
+        "type": "FIBER"
+      }
+    ]
+  },
+  {
+    "typeId": "ups_2200",
+    "category": "control",
+    "name": "APC Smart-UPS 2200VA 機櫃不斷電系統",
+    "icon": "fa-car-battery",
+    "isUps": true,
+    "upsVa": 2200,
+    "ru": 2,
+    "poeWatts": 0,
+    "powerWatts": 40,
+    "price": 9800,
+    "resCap": "N/A",
+    "bwGbps": 0,
+    "inputs": [
+      {
+        "name": "SNMP LAN",
+        "type": "LAN"
+      }
+    ],
+    "outputs": []
+  },
+  {
+    "typeId": "acc_pdu",
+    "category": "control",
+    "name": "1U 19\" 機櫃專用防雷電源排插 (12-Way Rack PDU)",
+    "icon": "fa-plug",
+    "isRackAcc": true,
+    "ru": 1,
+    "poeWatts": 0,
+    "powerWatts": 0,
+    "price": 1200,
+    "resCap": "N/A",
+    "bwGbps": 0,
+    "inputs": [],
+    "outputs": []
+  },
+  {
+    "typeId": "acc_patch",
+    "category": "network",
+    "name": "1U 24-Port Cat6A Shielded Patch Panel (配架)",
+    "icon": "fa-ethernet",
+    "isRackAcc": true,
+    "ru": 1,
+    "poeWatts": 0,
+    "powerWatts": 0,
+    "price": 1450,
+    "resCap": "N/A",
+    "bwGbps": 0,
+    "inputs": [
+      {
+        "name": "Rear Port 1",
+        "type": "LAN"
+      },
+      {
+        "name": "Rear Port 2",
+        "type": "LAN"
+      },
+      {
+        "name": "Rear Port 3",
+        "type": "LAN"
+      },
+      {
+        "name": "Rear Port 4",
+        "type": "LAN"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "Front Port 1",
+        "type": "LAN"
+      },
+      {
+        "name": "Front Port 2",
+        "type": "LAN"
+      },
+      {
+        "name": "Front Port 3",
+        "type": "LAN"
+      },
+      {
+        "name": "Front Port 4",
+        "type": "LAN"
+      }
+    ]
+  },
+  {
+    "typeId": "acc_brush",
+    "category": "control",
+    "name": "1U 19\" 毛刷式理線架 (Brush Cable Management)",
+    "icon": "fa-grip-lines",
+    "isRackAcc": true,
+    "ru": 1,
+    "poeWatts": 0,
+    "powerWatts": 0,
+    "price": 380,
+    "resCap": "N/A",
+    "bwGbps": 0,
+    "inputs": [],
+    "outputs": []
+  },
+  {
+    "typeId": "acc_shelf",
+    "category": "control",
+    "name": "1U 19\" 透氣承重機櫃層板 (Cantilever Rack Shelf)",
+    "icon": "fa-layer-group",
+    "isRackAcc": true,
+    "ru": 1,
+    "poeWatts": 0,
+    "powerWatts": 0,
+    "price": 480,
+    "resCap": "N/A",
+    "bwGbps": 0,
+    "inputs": [],
+    "outputs": []
+  },
+  {
+    "typeId": "acc_drawer",
+    "category": "control",
+    "name": "2U 19\" 帶鎖機櫃儲物抽屜 (放無線咪及配件)",
+    "icon": "fa-box-archive",
+    "isRackAcc": true,
+    "ru": 2,
+    "poeWatts": 0,
+    "powerWatts": 0,
+    "price": 1150,
+    "resCap": "N/A",
+    "bwGbps": 0,
+    "inputs": [],
+    "outputs": []
+  },
+  {
+    "typeId": "custom_tv",
+    "category": "video",
+    "name": "Commercial Display / TV [可於右側自訂牌子及尺寸]",
+    "icon": "fa-tv",
+    "ru": 0,
+    "poeWatts": 0,
+    "powerWatts": 180,
+    "price": 15000,
+    "resCap": "4K60",
+    "bwGbps": 0,
+    "inputs": [
+      {
+        "name": "HDMI In 1",
+        "type": "HDMI"
+      },
+      {
+        "name": "HDMI In 2",
+        "type": "HDMI"
+      },
+      {
+        "name": "RS-232 Ctrl",
+        "type": "RS232"
+      },
+      {
+        "name": "LAN Ctrl",
+        "type": "LAN"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "Audio Out",
+        "type": "AUDIO"
+      }
+    ]
+  },
+  {
+    "typeId": "crestron_ts1070",
+    "category": "control",
+    "name": "Crestron TS-1070-B-S (10.1\" 桌面觸控屏)",
+    "icon": "fa-tablet-screen-button",
+    "ru": 0,
+    "poeWatts": 15,
+    "powerWatts": 15,
+    "price": 12800,
+    "resCap": "N/A",
+    "bwGbps": 0,
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "PoE LAN Connection",
+        "type": "LAN"
+      }
+    ]
+  },
+  {
+    "typeId": "crestron_cp4n",
+    "category": "control",
+    "name": "Crestron CP4N (4-Series 雙網卡中控主機)",
+    "icon": "fa-gears",
+    "ru": 1,
+    "poeWatts": 0,
+    "powerWatts": 35,
+    "price": 19500,
+    "resCap": "N/A",
+    "bwGbps": 0,
+    "inputs": [
+      {
+        "name": "Control Subnet LAN",
+        "type": "LAN"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "COM 1 (RS-232)",
+        "type": "RS232"
+      },
+      {
+        "name": "COM 2 (RS-232)",
+        "type": "RS232"
+      },
+      {
+        "name": "AV Control LAN",
+        "type": "LAN"
+      }
+    ]
+  },
+  {
+    "typeId": "netgear_m4250_40",
+    "category": "network",
+    "name": "Netgear M4250-40G8XF-PoE+ (40-Port 1G PoE+ 960W)",
+    "icon": "fa-server",
+    "isSwitch": true,
+    "totalPorts": 48,
+    "poeBudget": 960,
+    "ru": 1,
+    "poeWatts": 0,
+    "powerWatts": 1100,
+    "price": 32800,
+    "resCap": "4K60",
+    "bwGbps": 0,
+    "inputs": [
+      {
+        "name": "Port 1-16 (AVoIP In)",
+        "type": "LAN"
+      },
+      {
+        "name": "Port 17-32 (Dante In)",
+        "type": "DANTE"
+      },
+      {
+        "name": "Port 33-40 (Ctrl In)",
+        "type": "LAN"
+      },
+      {
+        "name": "SFP+ 10G In",
+        "type": "FIBER"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "AVoIP Stream Out 1",
+        "type": "LAN"
+      },
+      {
+        "name": "AVoIP Stream Out 2",
+        "type": "LAN"
+      },
+      {
+        "name": "Dante Trunk Out",
+        "type": "DANTE"
+      },
+      {
+        "name": "SFP+ 10G Uplink",
+        "type": "FIBER"
+      }
+    ]
+  },
+  {
+    "typeId": "netgear_m4250_10",
+    "category": "network",
+    "name": "Netgear M4250-10G2F-PoE+ (8-Port PoE+ 125W AV Switch)",
+    "icon": "fa-network-wired",
+    "isSwitch": true,
+    "totalPorts": 10,
+    "poeBudget": 125,
+    "ru": 1,
+    "poeWatts": 0,
+    "powerWatts": 155,
+    "price": 7200,
+    "resCap": "4K60",
+    "bwGbps": 0,
+    "inputs": [
+      {
+        "name": "Port 1-4 (PoE+ In)",
+        "type": "LAN"
+      },
+      {
+        "name": "Port 5-8 (Dante In)",
+        "type": "DANTE"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "Port 9 (Control Out)",
+        "type": "LAN"
+      },
+      {
+        "name": "Port 10 (Dante Out)",
+        "type": "DANTE"
+      }
+    ]
+  },
+  {
+    "typeId": "shure_p300",
+    "category": "audio",
+    "name": "Shure IntelliMix P300 (Dante 會議音訊處理器 DSP)",
+    "icon": "fa-sliders",
+    "ru": 0,
+    "poeWatts": 15,
+    "powerWatts": 15,
+    "price": 14800,
+    "resCap": "N/A",
+    "bwGbps": 0.05,
+    "inputs": [
+      {
+        "name": "Dante PoE+ In (10ch)",
+        "type": "DANTE"
+      },
+      {
+        "name": "Analog In 1-2",
+        "type": "AUDIO"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "Dante Out (8ch)",
+        "type": "DANTE"
+      },
+      {
+        "name": "Balanced Line Out 1-2",
+        "type": "AUDIO"
+      }
+    ]
+  },
+  {
+    "typeId": "shure_mxa920",
+    "category": "audio",
+    "name": "Shure MXA920 (AI 天花陣列咪高峰)",
+    "icon": "fa-bullseye",
+    "ru": 0,
+    "poeWatts": 18,
+    "powerWatts": 18,
+    "price": 29500,
+    "resCap": "N/A",
+    "bwGbps": 0.05,
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "Dante / PoE+ Out",
+        "type": "DANTE"
+      }
+    ]
+  },
+  {
+    "typeId": "shure_ulxd4q",
+    "category": "audio",
+    "name": "Shure ULXD4Q (四通道數碼無線咪接收機)",
+    "icon": "fa-microphone-lines",
+    "ru": 1,
+    "poeWatts": 0,
+    "powerWatts": 45,
+    "price": 36000,
+    "resCap": "N/A",
+    "bwGbps": 0.05,
+    "inputs": [
+      {
+        "name": "RF Antenna In A/B",
+        "type": "AUDIO"
+      },
+      {
+        "name": "Control LAN",
+        "type": "LAN"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "Dante Primary Out",
+        "type": "DANTE"
+      },
+      {
+        "name": "XLR Mic Out 1-4",
+        "type": "AUDIO"
+      }
+    ]
+  },
+  {
+    "typeId": "shure_mxn5c",
+    "category": "audio",
+    "name": "Shure MXN5W-C (PoE+ Dante 網絡天花喇叭)",
+    "icon": "fa-bullhorn",
+    "ru": 0,
+    "poeWatts": 25,
+    "powerWatts": 25,
+    "price": 5200,
+    "resCap": "N/A",
+    "bwGbps": 0.02,
+    "inputs": [
+      {
+        "name": "Dante / PoE+ In",
+        "type": "DANTE"
+      }
+    ],
+    "outputs": []
+  },
+  {
+    "typeId": "wyrestorm_mx0402",
+    "category": "video",
+    "name": "WyreStorm MX-0402-HDBT-H2 (4x2 4K60 HDBT Matrix)",
+    "icon": "fa-shuffle",
+    "ru": 1,
+    "poeWatts": 0,
+    "powerWatts": 45,
+    "price": 12500,
+    "resCap": "4K60",
+    "bwGbps": 0,
+    "inputs": [
+      {
+        "name": "HDMI In 1 (Table)",
+        "type": "HDMI"
+      },
+      {
+        "name": "HDMI In 2 (AirMedia)",
+        "type": "HDMI"
+      },
+      {
+        "name": "LAN Control",
+        "type": "LAN"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "HDMI Out 1 (Main TV)",
+        "type": "HDMI"
+      },
+      {
+        "name": "HDMI/HDBT Out 2 (Sub TV)",
+        "type": "HDMI"
+      },
+      {
+        "name": "Audio De-embed Out",
+        "type": "AUDIO"
+      }
+    ]
+  },
+  {
+    "typeId": "kramer_swt3",
+    "category": "video",
+    "name": "Kramer SWT3-31-HU (USB-C & HDMI 4K60 Auto Switcher)",
+    "icon": "fa-plug-circle-bolt",
+    "ru": 0,
+    "poeWatts": 0,
+    "powerWatts": 35,
+    "price": 8200,
+    "resCap": "4K60",
+    "bwGbps": 0,
+    "inputs": [
+      {
+        "name": "USB-C In (60W PD)",
+        "type": "HDMI"
+      },
+      {
+        "name": "HDMI In 1",
+        "type": "HDMI"
+      },
+      {
+        "name": "HDMI In 2 (AirMedia)",
+        "type": "HDMI"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "HDMI 4K Out",
+        "type": "HDMI"
+      },
+      {
+        "name": "Balanced Audio Out",
+        "type": "AUDIO"
+      },
+      {
+        "name": "LAN / Control",
+        "type": "LAN"
+      }
+    ]
+  },
+  {
+    "typeId": "kramer_kt107",
+    "category": "control",
+    "name": "Kramer KT-107 (7\" PoE 牆身/桌面觸控屏)",
+    "icon": "fa-tablet-screen-button",
+    "ru": 0,
+    "poeWatts": 12,
+    "powerWatts": 12,
+    "price": 6800,
+    "resCap": "N/A",
+    "bwGbps": 0,
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "PoE LAN Connection",
+        "type": "LAN"
+      }
+    ]
+  }
+]
